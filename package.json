@@ -1,0 +1,33 @@
+
+{
+  "name": "telegram-ai-ats-backend",
+  "version": "1.0.0",
+  "description": "AI-powered Telegram ATS chatbot and React analytics dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "npm --prefix frontend install && npm --prefix frontend run build"
+  },
+  "keywords": [
+    "telegram",
+    "ats",
+    "resume-parser",
+    "ai",
+    "recruitment",
+    "nodejs",
+    "react",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "mammoth": "^1.8.0",
+    "node-telegram-bot-api": "^0.66.0",
+    "pdf-parse": "^1.1.1"
+  }
+}

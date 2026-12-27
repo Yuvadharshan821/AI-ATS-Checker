@@ -1,0 +1,29 @@
+{
+  "name": "telegram-ai-ats-backend",
+  "version": "1.0.0",
+  "description": "Telegram-based AI ATS Chatbot Backend supporting multiple resumes per Job Description",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "telegram",
+    "ats",
+    "resume-parser",
+    "ai",
+    "recruitment",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "mammoth": "^1.8.0",
+    "node-telegram-bot-api": "^0.66.0",
+    "pdf-parse": "^1.1.1"
+  }
+}
